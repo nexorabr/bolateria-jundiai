@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Bolateria · Confeitaria Artesanal em Jundiaí</title>
+<meta name="description" content="Bolo pro café, bolo de festa, banoffee no copo e brownies na Vila Rio Branco, em Jundiaí. Peça pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Kaushan+Script&family=Reddit+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--cobertura:#2B1714;--reboco:#F8E3E4;--reboco-2:#F2D2D5;--letreiro:#DB5A7B;--letreiro-esc:#B8405F;
+--g-verde:#7CC79A;--g-azul:#84BDE6;--g-amarelo:#F2D46B;--g-rosa:#F09BB0;--g-lilas:#A99BE0;
+--f-d:'Bagel Fat One',system-ui,sans-serif;--f-t:'Reddit Sans',system-ui,sans-serif;--f-m:'Kaushan Script',cursive;
+--pad:clamp(20px,5vw,72px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{background:var(--reboco);color:var(--cobertura);font-family:var(--f-t);font-size:18px;line-height:1.5;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1280px;margin:0 auto;padding:0 var(--pad)}
+/* topo */
+.barra{display:flex;justify-content:space-between;align-items:center;padding:22px var(--pad);max-width:1280px;margin:0 auto}
+.barra .m{font-family:var(--f-m);font-size:30px;color:var(--letreiro);text-decoration:none;line-height:1}
+.btn{display:inline-block;font-weight:700;font-size:16px;text-decoration:none;background:var(--cobertura);color:var(--reboco);padding:13px 22px;border-radius:0;transition:background .2s}
+.btn:hover{background:var(--letreiro-esc)}
+.btn.rosa{background:var(--letreiro);color:#fff}
+.btn.rosa:hover{background:var(--letreiro-esc)}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(24px,4vw,64px);align-items:center;padding:clamp(10px,3vw,40px) var(--pad) clamp(48px,7vw,96px);max-width:1280px;margin:0 auto}
+.letreiro{position:relative;margin:0 0 18px -8px}
+.letreiro svg{position:absolute;inset:-14% 0 -10% 0;width:100%;height:124%;overflow:hidden}
+.letreiro .wm{position:relative;font-family:var(--f-m);font-weight:400;color:var(--letreiro);font-size:clamp(68px,10.5vw,150px);line-height:1.05;padding:.12em .1em .1em}
+.kicker{font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:13px;margin-bottom:22px}
+h1{font-family:var(--f-d);font-weight:400;font-size:clamp(34px,4.2vw,58px);line-height:1.04;letter-spacing:-.01em;max-width:13ch;margin-bottom:22px}
+.lead{max-width:38ch;margin-bottom:30px}
+.acoes{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.acoes .sec{font-weight:700;text-decoration:underline;text-underline-offset:5px;text-decoration-color:var(--letreiro);text-decoration-thickness:3px}
+.mesa{position:relative;aspect-ratio:1;overflow:hidden}
+.mesa img{width:100%;height:100%;object-fit:cover}
+.mesa figcaption{position:absolute;left:0;bottom:0;background:var(--cobertura);color:var(--reboco);font-size:14px;font-weight:500;padding:10px 16px}
+.sp{opacity:0;animation:cai .7s cubic-bezier(.2,.8,.3,1.2) forwards;animation-delay:var(--d);transform-box:fill-box;transform-origin:center}
+@keyframes cai{from{opacity:0;translate:0 -26px}to{opacity:1;translate:0 0}}
+/* legenda */
+.legenda{border-top:2px solid var(--cobertura);border-bottom:2px solid var(--cobertura)}
+.legenda ul{list-style:none;display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px 30px;padding:20px var(--pad);max-width:1280px;margin:0 auto}
+.legenda a{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:700;font-size:17px}
+.legenda .t{font-weight:400;opacity:.7}
+.tr{width:30px;height:10px;flex:none}
+/* mesa de pratos */
+.sec-mesa{padding:clamp(64px,9vw,120px) 0}
+.cab{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:clamp(40px,6vw,80px);flex-wrap:wrap}
+h2{font-family:var(--f-d);font-weight:400;font-size:clamp(36px,5vw,68px);line-height:1;letter-spacing:-.01em}
+.cab p{max-width:34ch}
+.pratos{list-style:none;display:grid;grid-template-columns:repeat(6,1fr);gap:56px 40px}
+.item{grid-column:span 2}
+.i3{grid-column:2 / span 2} .i4{grid-column:4 / span 2}
+.i1{margin-top:90px} .i2{margin-top:180px} .i4{margin-top:90px}
+.prato{display:block;aspect-ratio:1;border-radius:50%;padding:7%;background:repeating-conic-gradient(from 3deg,#fff 0 4deg,#ead9da 4deg 5deg,#fff 5deg 9deg);box-shadow:0 18px 30px -18px rgba(43,23,20,.45),inset 0 0 0 2px #fff;transition:transform .5s cubic-bezier(.2,.8,.3,1)}
+.prato img{width:100%;height:100%;object-fit:cover;border-radius:50%;box-shadow:0 0 0 4px #fff}
+.prato:hover{transform:rotate(-6deg) scale(1.02)}
+.rotulo{margin-top:22px;padding-left:4px}
+.rotulo .tr{display:block;margin-bottom:10px}
+h3{font-family:var(--f-d);font-weight:400;font-size:28px;line-height:1.1;margin-bottom:6px}
+.rotulo p{font-size:16px;max-width:32ch;margin-bottom:12px}
+.pedir{font-weight:700;font-size:15px;text-decoration:underline;text-decoration-color:var(--letreiro);text-decoration-thickness:3px;text-underline-offset:5px}
+/* lista da porta */
+.porta-lista{background:var(--cobertura);color:var(--reboco);padding:clamp(64px,9vw,120px) 0}
+.porta-lista .k{font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:13px;color:var(--g-rosa);margin-bottom:28px}
+.linha{font-family:var(--f-d);font-size:clamp(34px,5.4vw,78px);line-height:1.18;display:flex;flex-wrap:wrap;align-items:center;gap:.08em .32em}
+.linha .it{white-space:nowrap;display:inline-flex;align-items:center;gap:.3em} .linha .sep{width:.55em;height:.2em}
+.porta-lista .nota{margin-top:40px;max-width:52ch;opacity:.85}
+/* festa */
+.festa{display:grid;grid-template-columns:1fr 1fr;align-items:stretch;background:var(--reboco-2)}
+.festa .foto{min-height:520px}
+.festa .foto img{width:100%;height:100%;object-fit:cover}
+.festa .txt{padding:clamp(40px,7vw,100px) var(--pad);display:flex;flex-direction:column;justify-content:center;gap:22px}
+.festa .txt p{max-width:40ch} .festa .txt .btn{align-self:flex-start}
+.etq{align-self:flex-start;display:flex;gap:10px;align-items:center;font-weight:700;font-size:14px;letter-spacing:.12em;text-transform:uppercase}
+/* porta */
+.toldo{height:46px;background:var(--letreiro);box-shadow:0 16px 18px -12px rgba(43,23,20,.35);position:relative}
+.toldo:after{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:#9c9396}
+.porta{padding:clamp(56px,8vw,110px) 0}
+.porta .g{display:grid;grid-template-columns:.8fr 1fr;gap:clamp(30px,6vw,90px);align-items:center}
+.porta figure img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
+.porta figcaption{font-size:14px;margin-top:10px;opacity:.75}
+.end{font-family:var(--f-d);font-size:clamp(28px,3.4vw,44px);line-height:1.12;margin:18px 0 22px}
+.dados{list-style:none;margin:0 0 30px;display:grid;gap:8px}
+.dados a{font-weight:700}
+footer{border-top:2px solid var(--cobertura);padding:26px 0;width:calc(min(1280px,100%) - 2*var(--pad));display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px;margin:0 auto}
+footer .m{font-family:var(--f-m);color:var(--letreiro);font-size:24px;line-height:1}
+@media (max-width:900px){
+ .hero{grid-template-columns:1fr}
+ .pratos{grid-template-columns:1fr 1fr;gap:44px 22px}
+ .item,.i3,.i4{grid-column:auto;margin-top:0}
+ .i1,.i4{margin-top:60px}
+ .i3{margin-top:0}
+ .i4{grid-column:2}
+ .festa{grid-template-columns:1fr} .festa .foto{min-height:0;aspect-ratio:4/5}
+ .porta .g{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+ body{font-size:17px}
+ .pratos{grid-template-columns:1fr} .item,.i1,.i4{grid-column:auto;margin-top:0}
+ .prato{width:86%} .item:nth-child(even) .prato{margin-left:14%}
+ .barra .btn{padding:11px 14px;font-size:14px}
+ .legenda ul{flex-direction:column}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important} .sp{opacity:1}}
+</style>
+</head>
+<body>
+<header class="barra"><a class="m" href="#">Bolateria</a><a class="btn" href="https://wa.me/5511930235530?text=Oi%21%20Vi%20o%20site%20da%20Bolateria%20e%20queria%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></header>
+<main>
+<section class="hero">
+ <div>
+  <p class="kicker">Confeitaria artesanal · Jundiaí</p>
+  <div class="letreiro" aria-hidden="true"><svg viewBox="0 0 640 300" preserveAspectRatio="none"><rect class="sp" style="--d:0ms" x="403" y="27" width="22" height="7" rx="3.5" fill="var(--g-lilas)" transform="rotate(128 414 30)"/><rect class="sp" style="--d:18ms" x="360" y="24" width="22" height="7" rx="3.5" fill="var(--g-lilas)" transform="rotate(150 371 27)"/><rect class="sp" style="--d:36ms" x="302" y="17" width="22" height="7" rx="3.5" fill="var(--g-verde)" transform="rotate(142 313 21)"/><rect class="sp" style="--d:54ms" x="447" y="12" width="22" height="7" rx="3.5" fill="var(--g-lilas)" transform="rotate(153 458 15)"/><rect class="sp" style="--d:72ms" x="518" y="10" width="22" height="7" rx="3.5" fill="var(--g-amarelo)" transform="rotate(61 529 14)"/><rect class="sp" style="--d:90ms" x="556" y="32" width="22" height="7" rx="3.5" fill="var(--g-lilas)" transform="rotate(66 567 36)"/><rect class="sp" style="--d:108ms" x="486" y="39" width="22" height="7" rx="3.5" fill="var(--g-lilas)" transform="rotate(126 497 42)"/><rect class="sp" style="--d:126ms" x="599" y="22" width="22" height="7" rx="3.5" fill="var(--g-lilas)" transform="rotate(15 610 26)"/></svg><div class="wm">Bolateria</div></div>
+  <h1>Bolo pro café, bolo de festa e doce no copo.</h1>
+  <p class="lead">Uma portinha rosa na Vila Rio Branco com bolo de furo na vitrine, banoffee, brownies e bolo decorado sob encomenda.</p>
+  <div class="acoes"><a class="btn rosa" href="#mesa">Ver o que tem</a><a class="sec" href="#porta">Onde fica</a></div>
+ </div>
+ <figure class="mesa"><img src="img/mesa.jpg" alt="Bolos de furo da Bolateria vistos de cima, em pratinhos brancos" width="1200" height="1200"><figcaption>A mesa de bolos de furo</figcaption></figure>
+</section>
+<nav class="legenda" aria-label="Categorias"><ul>
+ <li><a href="#p0"><svg class="tr" viewBox="0 0 30 10"><rect x="2" y="1.5" width="26" height="7" rx="3.5" fill="var(--g-verde)"/></svg>Pro café <span class="t">bolos de furo</span></a></li>
+ <li><a href="#p2"><svg class="tr" viewBox="0 0 30 10"><rect x="2" y="1.5" width="26" height="7" rx="3.5" fill="var(--g-azul)"/></svg>No copo <span class="t">banoffee</span></a></li>
+ <li><a href="#p3"><svg class="tr" viewBox="0 0 30 10"><rect x="2" y="1.5" width="26" height="7" rx="3.5" fill="var(--g-amarelo)"/></svg>Na tábua <span class="t">brownies e docinhos</span></a></li>
+ <li><a href="#p4"><svg class="tr" viewBox="0 0 30 10"><rect x="2" y="1.5" width="26" height="7" rx="3.5" fill="var(--g-lilas)"/></svg>Pra festa <span class="t">sob encomenda</span></a></li>
+</ul></nav>
+<section class="sec-mesa" id="mesa"><div class="wrap">
+ <div class="cab"><h2>A mesa,<br>vista de cima</h2><p>Escolha o prato e toque em “Pedir esse”: a mensagem já vai pronta pro WhatsApp. Os valores a gente passa na conversa.</p></div>
+ <ul class="pratos">
+<li class="item i0" id="p0">
+  <a class="prato" href="https://wa.me/5511930235530?text=Oi%21%20Vi%20o%20site%20da%20Bolateria%20e%20queria%20pedir%20um%20bolo%20pro%20caf%C3%A9.%20Quais%20sabores%20tem%20hoje%3F" target="_blank" rel="noopener" aria-label="Pedir Bolo pro café no WhatsApp"><img src="img/cafe.jpg" alt="Bolo pro café, foto da Bolateria" width="900" height="1200"></a>
+  <div class="rotulo"><svg class="tr" viewBox="0 0 30 10" aria-hidden="true"><rect x="2" y="1.5" width="26" height="7" rx="3.5" fill="var(--g-verde)"/></svg>
+  <h3>Bolo pro café</h3><p>Bolo caseiro de furo, do jeito que vai pra mesa da tarde.</p><a class="pedir" href="https://wa.me/5511930235530?text=Oi%21%20Vi%20o%20site%20da%20Bolateria%20e%20queria%20pedir%20um%20bolo%20pro%20caf%C3%A9.%20Quais%20sabores%20tem%20hoje%3F" target="_blank" rel="noopener">Pedir esse</a></div>
+</li>
+<li class="item i1" id="p1">
+  <a class="prato" href="https://wa.me/5511930235530?text=Oi%21%20Vi%20o%20site%20da%20Bolateria%20e%20queria%20um%20bolo%20de%20furo%20com%20cobertura.%20Quais%20t%C3%AAm%20hoje%3F" target="_blank" rel="noopener" aria-label="Pedir Bolo com cobertura no WhatsApp"><img src="img/anel.jpg" alt="Bolo com cobertura, foto da Bolateria" width="900" height="1200"></a>
+  <div class="rotulo"><svg class="tr" viewBox="0 0 30 10" aria-hidden="true"><rect x="2" y="1.5" width="26" height="7" rx="3.5" fill="var(--g-verde)"/></svg>
+  <h3>Bolo com cobertura</h3><p>Bolo de furo com cobertura de chocolate e granulado, ou com coco por cima.</p><a class="pedir" href="https://wa.me/5511930235530?text=Oi%21%20Vi%20o%20site%20da%20Bolateria%20e%20queria%20um%20bolo%20de%20furo%20com%20cobertura.%20Quais%20t%C3%AAm%20hoje%3F" target="_blank" rel="noopener">Pedir esse</a></div>
+</li>
+<li class="item i2" id="p2">
+  <a class="prato" href="https://wa.me/5511930235530?text=Oi%21%20Vi%20o%20site%20da%20Bolateria%20e%20queria%20pedir%20banoffee%20no%20copo." target="_blank" rel="noopener" aria-label="Pedir Banoffee no copo no WhatsApp"><img src="img/banoffee.jpg" alt="Banoffee no copo, foto da Bolateria" width="900" height="1200"></a>
+  <div class="rotulo"><svg class="tr" viewBox="0 0 30 10" aria-hidden="true"><rect x="2" y="1.5" width="26" height="7" rx="3.5" fill="var(--g-azul)"/></svg>
+  <h3>Banoffee no copo</h3><p>Camadas de doce de leite, creme e banana, com chantilly por cima.</p><a class="pedir" href="https://wa.me/5511930235530?text=Oi%21%20Vi%20o%20site%20da%20Bolateria%20e%20queria%20pedir%20banoffee%20no%20copo." target="_blank" rel="noopener">Pedir esse</a></div>
+</li>
+<li class="item i3" id="p3">
+  <a class="prato" href="https://wa.me/5511930235530?text=Oi%21%20Vi%20o%20site%20da%20Bolateria%20e%20queria%20saber%20dos%20brownies%20e%20docinhos%20de%20hoje." target="_blank" rel="noopener" aria-label="Pedir Brownies e docinhos no WhatsApp"><img src="img/brownies.jpg" alt="Brownies e docinhos, foto da Bolateria" width="900" height="1200"></a>
+  <div class="rotulo"><svg class="tr" viewBox="0 0 30 10" aria-hidden="true"><rect x="2" y="1.5" width="26" height="7" rx="3.5" fill="var(--g-amarelo)"/></svg>
+  <h3>Brownies e docinhos</h3><p>Brownie com doce de leite, brownie com creme e o que mais tiver na vitrine.</p><a class="pedir" href="https://wa.me/5511930235530?text=Oi%21%20Vi%20o%20site%20da%20Bolateria%20e%20queria%20saber%20dos%20brownies%20e%20docinhos%20de%20hoje." target="_blank" rel="noopener">Pedir esse</a></div>
+</li>
+<li class="item i4" id="p4">
+  <a class="prato" href="https://wa.me/5511930235530?text=Oi%21%20Vi%20o%20site%20da%20Bolateria%20e%20queria%20encomendar%20um%20bolo%20de%20festa.%20Pode%20me%20passar%20como%20funciona%3F" target="_blank" rel="noopener" aria-label="Pedir Bolo de festa no WhatsApp"><img src="img/rosas.jpg" alt="Bolo de festa, foto da Bolateria" width="900" height="1200"></a>
+  <div class="rotulo"><svg class="tr" viewBox="0 0 30 10" aria-hidden="true"><rect x="2" y="1.5" width="26" height="7" rx="3.5" fill="var(--g-lilas)"/></svg>
+  <h3>Bolo de festa</h3><p>Bolo decorado sob encomenda, como esse de rosas lilás.</p><a class="pedir" href="https://wa.me/5511930235530?text=Oi%21%20Vi%20o%20site%20da%20Bolateria%20e%20queria%20encomendar%20um%20bolo%20de%20festa.%20Pode%20me%20passar%20como%20funciona%3F" target="_blank" rel="noopener">Pedir esse</a></div>
+</li>
+ </ul>
+</div></section>
+<section class="porta-lista"><div class="wrap">
+ <p class="k">A lista do cavalete da porta</p>
+ <p class="linha"><span class="it">Bolo p/ café<svg class="sep" viewBox="0 0 30 10" aria-hidden="true"><rect x="2" y="1.5" width="26" height="7" rx="3.5" fill="var(--g-verde)" transform="rotate(-24 15 5)"/></svg></span><span class="it">Bolo gelado de coco<svg class="sep" viewBox="0 0 30 10" aria-hidden="true"><rect x="2" y="1.5" width="26" height="7" rx="3.5" fill="var(--g-azul)" transform="rotate(18 15 5)"/></svg></span><span class="it">Banoffee<svg class="sep" viewBox="0 0 30 10" aria-hidden="true"><rect x="2" y="1.5" width="26" height="7" rx="3.5" fill="var(--g-amarelo)" transform="rotate(-40 15 5)"/></svg></span><span class="it">Brigadeiro<svg class="sep" viewBox="0 0 30 10" aria-hidden="true"><rect x="2" y="1.5" width="26" height="7" rx="3.5" fill="var(--g-rosa)" transform="rotate(32 15 5)"/></svg></span><span class="it">Salgados<svg class="sep" viewBox="0 0 30 10" aria-hidden="true"><rect x="2" y="1.5" width="26" height="7" rx="3.5" fill="var(--g-lilas)" transform="rotate(-10 15 5)"/></svg></span><span class="it">Brownies<svg class="sep" viewBox="0 0 30 10" aria-hidden="true"><rect x="2" y="1.5" width="26" height="7" rx="3.5" fill="var(--g-verde)" transform="rotate(-24 15 5)"/></svg></span><span class="it">Café</span></p>
+ <p class="nota">É o que está escrito no cavalete na entrada. O que tem no dia muda: pergunta no WhatsApp antes de passar.</p>
+</div></section>
+<section class="festa">
+ <div class="foto"><img src="img/rosas.jpg" alt="Bolo branco com cascata de rosas lilás confeitadas" width="900" height="1200"></div>
+ <div class="txt">
+  <span class="etq"><svg class="tr" viewBox="0 0 30 10" aria-hidden="true"><rect x="2" y="1.5" width="26" height="7" rx="3.5" fill="var(--g-lilas)"/></svg>Pra festa</span>
+  <h2>Bolo decorado, do tamanho da sua festa</h2>
+  <p>Rosas confeitadas, cores do tema, tamanho pro número de convidados. Conta a data e a ideia que a gente monta junto.</p>
+  <a class="btn" href="https://wa.me/5511930235530?text=Oi%21%20Vi%20o%20site%20da%20Bolateria%20e%20queria%20or%C3%A7amento%20de%20um%20bolo%20de%20festa.%20A%20festa%20%C3%A9%20dia%20___%20para%20___%20pessoas." target="_blank" rel="noopener">Pedir orçamento</a>
+ </div>
+</section>
+<div class="toldo" aria-hidden="true"></div>
+<section class="porta" id="porta"><div class="wrap g">
+ <figure><img src="img/fachada.jpg" alt="Fachada rosa da Bolateria com o letreiro e o cavalete na porta" width="900" height="1200"><figcaption>A portinha rosa com o cavalete na calçada.</figcaption></figure>
+ <div>
+  <p class="kicker">A porta</p>
+  <p class="end">R. Tiradentes, 686<br>Vila Rio Branco, Jundiaí</p>
+  <ul class="dados">
+   <li>WhatsApp: <a href="https://wa.me/5511930235530?text=Oi%21%20Vi%20o%20site%20da%20Bolateria%20e%20queria%20fazer%20um%20pedido." target="_blank" rel="noopener">(11) 93023-5530</a></li>
+   <li>Instagram: <a href="https://instagram.com/bolateria.confeitaria" target="_blank" rel="noopener">@bolateria.confeitaria</a></li>
+   <li><a href="https://www.google.com/maps/search/?api=1&query=Bolateria%20R.%20Tiradentes%20686%20Jundia%C3%AD" target="_blank" rel="noopener">Abrir no mapa</a></li>
+  </ul>
+  <a class="btn rosa" href="https://wa.me/5511930235530?text=Oi%21%20Vi%20o%20site%20da%20Bolateria%20e%20queria%20fazer%20um%20pedido." target="_blank" rel="noopener">Fazer pedido</a>
+ </div>
+</div></section>
+</main>
+<footer><span class="m">Bolateria</span><span>Confeitaria Artesanal · Jundiaí-SP</span></footer>
+</body></html>
